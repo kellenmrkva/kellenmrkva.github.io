@@ -1,7 +1,7 @@
 :root{
   --bg:#f6f4ee; --card:#ffffff; --ink:#1f1d2b; --muted:#5d5a6b; --line:#e3dfd3;
-  --accent:#4b3aa6; --accent-soft:#ece9fb; --gold:#8a6200; --gold-soft:#fbf1d6;
-  --press:#0f5f73; --press-soft:#e1f2f5; --flag:#b4232c;
+  --accent:#244f3d; --accent-soft:#e6eee9; --gold:#8a6200; --gold-soft:#fbf1d6;
+  --press:#43378f; --press-soft:#eae7f7; --flag:#b4232c;
   --radius:10px; --max:860px;
 }
 *{box-sizing:border-box}

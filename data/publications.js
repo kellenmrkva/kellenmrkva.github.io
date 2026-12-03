@@ -18,13 +18,13 @@
 window.TOPICS = [
   { slug: "nudges",          label: "Nudges / Choice Architecture" },
   { slug: "jdm",             label: "JDM" },
-  { slug: "social-psych",    label: "Social Psychology" },
   { slug: "consumer-choice", label: "Consumer Choice" },
   { slug: "experimentation", label: "A/B Tests / Experimentation" },
   { slug: "ethics",          label: "Ethical Dimensions of Marketing" },
   { slug: "attention",       label: "Attention & Memory" },
   { slug: "dark-patterns",   label: "Dark Patterns & Manipulative Design" },
   { slug: "ai",              label: "AI" },
+  { slug: "social-psych",    label: "Social Psychology" },
   { slug: "heterogeneity",   label: "Heterogeneity" },
 ];
 
